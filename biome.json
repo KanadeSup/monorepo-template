@@ -16,6 +16,10 @@
 	},
 	"linter": {
 		"enabled": true,
+    "domains": {
+      "next": "recommended",
+      "react": "recommended"
+    },
 		"rules": {
 			"recommended": true
 		}
@@ -25,11 +29,16 @@
 			"quoteStyle": "double"
 		}
 	},
+  "css": {
+    "parser": {
+      "tailwindDirectives": true
+    }
+  },
 	"assist": {
 		"enabled": true,
 		"actions": {
 			"source": {
-				"organizeImports": "on"
+				"recommended": true
 			}
 		}
 	}

@@ -1,0 +1,9 @@
+{
+  "extends": "//",
+  "formatter": {
+    "includes": [
+      "**/*.{ts,tsx,js,jsx}",
+      "!next-env.d.ts"
+    ]
+	}
+}

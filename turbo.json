@@ -8,9 +8,15 @@
       "outputs": [".next/**", "!.next/cache/**"]
     },
     "lint": {
+      "cache": false,
       "dependsOn": ["^lint"]
     },
+    "lint:fix": {
+      "cache": false,
+      "dependsOn": ["^lint:fix"]
+    },
     "format": {
+      "cache": false,
       "dependsOn": ["^format"]
     },
     "typecheck": {
