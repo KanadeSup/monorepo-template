@@ -21,7 +21,10 @@
       "react": "recommended"
     },
 		"rules": {
-			"recommended": true
+			"recommended": true,
+      "a11y": {
+        "noSvgWithoutTitle": "off"
+      }
 		}
 	},
 	"javascript": {
