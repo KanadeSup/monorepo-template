@@ -4,7 +4,11 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "format": "turbo format",
+    "typecheck": "turbo typecheck",
     "prepare": "husky"
   },
   "keywords": [],
@@ -22,7 +26,10 @@
     "@biomejs/biome": "2.4.15",
     "@commitlint/cli": "^21.0.0",
     "@commitlint/config-conventional": "^21.0.0",
+    "@workspace/typescript-config": "workspace:*",
     "husky": "^9.1.7",
-    "lint-staged": "^17.0.4"
+    "lint-staged": "^17.0.4",
+    "turbo": "^2.9.12",
+    "typescript": "^5.9.3"
   }
 }
