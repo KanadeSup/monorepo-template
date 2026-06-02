@@ -1,54 +1,59 @@
 {
-	"$schema": "https://biomejs.dev/schemas/2.4.15/schema.json",
-	"vcs": {
-		"enabled": true,
-		"clientKind": "git",
-		"useIgnoreFile": true
-	},
-	"files": {
-		"ignoreUnknown": false
-	},
-	"formatter": {
-		"enabled": true,
-		"indentStyle": "space",
+  "$schema": "https://biomejs.dev/schemas/2.4.15/schema.json",
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
+  "files": {
+    "ignoreUnknown": false
+  },
+  "formatter": {
+    "enabled": true,
+    "indentStyle": "space",
     "indentWidth": 2,
     "lineWidth": 120
-	},
-	"linter": {
-		"enabled": true,
-    "domains": {
-      "next": "recommended",
-      "react": "recommended"
-    },
-		"rules": {
-			"recommended": true,
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "recommended": true,
       "a11y": {
         "noSvgWithoutTitle": "off"
       }
-		}
-	},
-	"javascript": {
-		"formatter": {
-			"quoteStyle": "double"
-		},
+    }
+  },
+  "javascript": {
+    "formatter": {
+      "quoteStyle": "double"
+    },
     "parser": {
       "unsafeParameterDecoratorsEnabled": true
     }
-	},
+  },
   "css": {
     "parser": {
       "tailwindDirectives": true
     }
   },
-	"assist": {
-		"enabled": true,
-		"actions": {
-			"source": {
-				"recommended": true
-			}
-		}
-	},
+  "assist": {
+    "enabled": true,
+    "actions": {
+      "source": {
+        "recommended": true
+      }
+    }
+  },
   "overrides": [
+    {
+      "includes": ["app/web/**/*.{ts,tsx,js,jsx}"],
+      "linter": {
+        "domains": {
+          "next": "recommended",
+          "react": "recommended"
+        }
+      }
+    },
     {
       "includes": ["**/*.controller.ts", "**/*.service.ts", "**/*.repository.ts"],
       "linter": {
