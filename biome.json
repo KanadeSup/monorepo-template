@@ -30,7 +30,10 @@
 	"javascript": {
 		"formatter": {
 			"quoteStyle": "double"
-		}
+		},
+    "parser": {
+      "unsafeParameterDecoratorsEnabled": true
+    }
 	},
   "css": {
     "parser": {
@@ -44,5 +47,17 @@
 				"recommended": true
 			}
 		}
-	}
+	},
+  "overrides": [
+    {
+      "includes": ["**/*.controller.ts", "**/*.service.ts", "**/*.repository.ts"],
+      "linter": {
+        "rules": {
+          "style": {
+            "useImportType": "off"
+          }
+        }
+      }
+    }
+  ]
 }
